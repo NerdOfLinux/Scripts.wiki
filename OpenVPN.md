@@ -1,4 +1,5 @@
-Creating your own VPN server is a cheap and now easy way to ensure your privacy.<!--more-->
+Creating your own VPN server is a cheap and now easy way to ensure your privacy.
+
 <h2>What is a VPN?</h2>
 Well, a VPN stands for <strong>V</strong>irtual <strong>P</strong>rivate <strong>N</strong>etwork, and it basically encrypts all the data between you and a server. This means that all internet traffic appears to be coming from the server's IP address, and that hackers can't intercept your connection, as it's securely encrypted. OpenVPN is among the most popular and secure VPN servers out there. The problem? It's nearly impossible to configure properly. So, that's why I improved upon a script to give you the easiest way possible!
 <h2>How?</h2>
