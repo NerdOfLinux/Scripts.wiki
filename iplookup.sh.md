@@ -14,6 +14,12 @@ ipcache="~/.ipcache"
 ```
 this will store the cache in your home folder. 
 
+Also, be sure `jq` is installed. This is what does the JSON parsing in the script. To install on Debian/Ubuntu, run:
+
+```shell
+sudo apt install jq
+```
+
 ## Usage
 Once installed, just run:
 
