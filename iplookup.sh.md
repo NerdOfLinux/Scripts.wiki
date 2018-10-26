@@ -1,5 +1,12 @@
 This is a nice little script to get basic info on an IP address.
 
+## Download
+To download just this script, without the entire repository, just run:
+
+```shell
+wget https://raw.githubusercontent.com/NerdOfLinux/Scripts/master/utils/iplookup.sh
+```
+
 ## Setup
 The only thing you need to do to set this up is move the script into a folder in your `$PATH`, such as `/usr/local/bin`. To do this, simply run the following in the folder containing the script:
 
