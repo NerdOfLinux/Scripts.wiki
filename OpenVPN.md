@@ -104,4 +104,4 @@ mpack -s "OVPN cert" client.ovpn email_address_here
 <h2> Why not use the original script? </h2>
 That's up to you, but my version uses a more updated version of EasyRSA, gives you the option to choose cipher, cipher size, hash size, RSA key size, renegotiation time, and a bit more. There are a ton of other scripts out there too, but be sure to look at the source code before trusting them, you never know where a keylogger installer could be hiding. 
 
-Get the latest version [on my blog](https://nerdoflinux.com/tech/internet/set-openvpn-server/).
+Get the latest version [on my blog](https://medium.com/bob-kfir-tech/setting-up-a-private-openvpn-server-e5d4852494b7).
